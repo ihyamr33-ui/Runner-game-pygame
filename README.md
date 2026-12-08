@@ -66,8 +66,9 @@ Oleh: Ihya Miftahurrohman (NIM 301250017), Kelas 3B Teknik Informatika UNIBBA
 
 ## Catatan tentang repo ini
 
-Repo ini di-upload ke GitHub sebagai **satu snapshot commit** melalui
-konektor GitHub (hanya file teks yang bisa di-push). Riwayat 7 commit lokal
-(jendela kosong, latar, pemain, musuh, skor, dokumentasi, ganti sprite
-kucing) tidak ikut terpindah; seluruh kode dan aset tetap lengkap dan bisa
-dijalankan setelah `python make_assets.py`.
+Repo ini di-upload ke GitHub sebagai satu snapshot commit melalui
+konektor GitHub (hanya file teks yang bisa di-push), lalu ditambah commit
+dokumentasi (CHANGELOG, hasil uji, LICENSE) sehingga total 5 commit.
+Riwayat 7 commit lokal (jendela kosong, latar, pemain, musuh, skor,
+dokumentasi, ganti sprite kucing) tidak ikut terpindah; seluruh kode dan
+aset tetap lengkap dan bisa dijalankan setelah `python make_assets.py`.
