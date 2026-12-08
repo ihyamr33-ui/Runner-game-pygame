@@ -1,0 +1,10 @@
+Hasil uji headless — Runner Game (Python + Pygame)
+Tanggal: 2026-12-08
+Perintah: SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python test_headless.py
+Python 3.12.3, pygame 2.6.1 (SDL 2.28.4)
+
+OK screenshot 01-intro.png: 25 KB, 800x400
+OK screenshot 02-gameplay.png: 20 KB, 800x400
+OK 600 frame berjalan tanpa crash
+OK screenshot 03-gameover.png: 28 KB, 800x400
+SEMUA UJI LULUS
